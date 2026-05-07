@@ -1,7 +1,7 @@
 import { MemberModel } from "../models/memberModel.js";
 
 export const MemberController = {
-  // Mendapatkan semua daftar anggota
+  // Mendapatkan semua daftar anggota perpustakaan
   async getAllMembers(req, res) {
     try {
       const members = await MemberModel.getAll();
